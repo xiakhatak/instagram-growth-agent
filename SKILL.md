@@ -1,3 +1,7 @@
+---
+name: instagram-growth-agent
+---
+
 # Instagram Growth Intelligence Agent Skills
 
 ## Mission
