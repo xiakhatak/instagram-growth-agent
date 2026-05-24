@@ -1,5 +1,6 @@
 ---
 name: instagram-growth-agent
+description: AI-powered Instagram analytics system for reel analysis, hook intelligence, and audience pattern detection. Use this skill to analyze Instagram content performance and generate growth recommendations.
 ---
 
 # Instagram Growth Intelligence Agent Skills
